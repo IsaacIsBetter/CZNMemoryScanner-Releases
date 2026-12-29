@@ -4,7 +4,7 @@ Windows installers and automatic update packages for CZN Memory Scanner, a scree
 
 ## Downloads
 
-[Download the Windows installer](https://github.com/IsaacIsBetter/CZNMemoryScanner-Releases/releases/latest/download/CZNMemoryScanner-Setup.exe) or browse the [Releases page](https://github.com/IsaacIsBetter/CZNMemoryScanner-Releases/releases).
+[Download the Windows installer](https://github.com/IsaacIsBetter/CZNMemoryScanner-Releases/releases/latest/download/CZNMemoryScanner-Setup.msi) or browse the [Releases page](https://github.com/IsaacIsBetter/CZNMemoryScanner-Releases/releases).
 
 ## Questions, issues and suggestions
 
